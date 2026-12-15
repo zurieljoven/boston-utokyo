@@ -1,0 +1,51 @@
+name: Build and deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # "Run workflow" button, also used by the Sheet's 更新 menu
+  schedule:
+    - cron: "*/30 * * * *" # pick up Sheet edits every 30 minutes
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # The 30-minute schedule only matters once the Google Sheet is connected (SHEET_ID set).
+    if: github.event_name != 'schedule' || vars.SHEET_ID != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build from the Google Sheet
+        run: node build.mjs
+        env:
+          SHEET_ID: ${{ vars.SHEET_ID }}
+      - name: Make sure edit mode is not published
+        # Edit mode (edit.mjs, tools/) is for local use only; stop if any of it reaches the site.
+        run: |
+          if grep -rqE "__edit|edit-panel|ed-bar" dist; then
+            echo "Edit mode found in dist/. Not deploying."; exit 1
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

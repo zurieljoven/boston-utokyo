@@ -1,0 +1,13 @@
+group,name_en,name_ja,note_en,note_ja,logo,url,status
+nonprofit,WINGS-LST,WINGS-LST,"WINGS-LST is a doctoral program at the University of Tokyo, run jointly by its graduate schools and research institutes. It trains researchers with deep expertise in the life sciences who aim to contribute to human health over the long term.",WINGS-LSTは、東京大学の研究科・研究所が連携して運営する博士課程の教育プログラムです。生命科学の高度な専門性を持ち、長期的な視点で人々の健康に貢献する研究者の育成を目指しています。,assets/partners/wings-lst.png,,draft
+nonprofit,SPIE,SPIE,"SPIE is an international non-profit society of optics and photonics professionals and researchers, with members around the world. It organizes major conferences and exhibitions, including Photonics West, publishes scientific journals, and supports education and careers in the field.",SPIEは、光学・フォトニクス分野の専門家と研究者による国際的な非営利学会です。Photonics Westをはじめとする主要な国際会議や展示会の開催、学術誌の発行、教育やキャリア支援を行っています。,assets/partners/spie.png,,draft
+nonprofit,Optica,Optica（旧OSA）,"Optica (formerly OSA) is a society dedicated to advancing optics and photonics worldwide. Founded in 1916, it brings together scientists, engineers, students and business professionals through its journals, meetings and educational programs.",Optica（旧OSA）は、光学・フォトニクスの発展を世界的に推進する学会です。1916年に設立され、学術誌や学会、教育プログラムを通じて、研究者、技術者、学生、産業界の人々をつないでいます。,assets/partners/optica.png,,draft
+industry,Thorlabs,ソーラボ,,,assets/sponsors/thorlabs.png,,draft
+industry,KEYENCE,キーエンス,,,assets/sponsors/keyence.png,,draft
+industry,Waken B Tech,ワケンビーテック,,,assets/sponsors/waken.png,,draft
+industry,Nacalai Tesque,ナカライテスク,,,assets/sponsors/nacalai.png,,draft
+industry,Bruker,ブルカー,,,assets/sponsors/bruker.png,,draft
+industry,D.S.K (Dosaka EM),堂阪イーエム,,,assets/sponsors/dsk.png,,draft
+industry,Pfizer,ファイザー,,,assets/sponsors/pfizer.png,,draft
+industry,PNEUM,プネウム,,,assets/sponsors/pneum.png,,draft
+industry,Novartis,ノバルティス,,,assets/sponsors/novartis.png,,draft

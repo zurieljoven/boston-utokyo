@@ -1,0 +1,86 @@
+key,page,en,ja,status,notes
+site.name,all,Boston/U-Tokyo Graduate Symposium,ボストン・東京大学 大学院生シンポジウム,draft,
+brand.edition,all,6th Annual,第6回,draft,Shown before the name on the home title and in the footer. Update each year.
+brand.line1,all,Boston/U-Tokyo,ボストン・東京大学,draft,First line of the name in the header and home title. The / is shown in the accent color.
+brand.line2,all,Graduate Symposium,大学院生シンポジウム,draft,Second line of the name
+site.edition,all,"The 6th Annual Symposium, 2027",第6回シンポジウム（2027年）,draft,
+event.dates.label,all,Dates,日程,draft,
+event.venue.label,all,Location,開催地,draft,
+event.dates,all,"October 20-23, 2027",2027年10月20日（水）〜23日（土）,draft,Confirmed dates
+event.venue,all,"Boston, Massachusetts, USA",米国マサチューセッツ州ボストン,draft,
+event.main.label,all,Venue,会場,draft,
+event.main,all,Massachusetts General Hospital,マサチューセッツ総合病院,draft,
+nav.home,all,Home,ホーム,draft,
+nav.schedule,all,Schedule,プログラム,draft,
+nav.team,all,Team,チーム,draft,
+nav.sponsors,all,Sponsors,協賛・協力,draft,
+nav.contact,all,Contact,お問い合わせ,draft,
+nav.register,all,Register,参加登録,draft,
+footer.text,all,Organized by graduate students in Boston and at the University of Tokyo.,ボストンおよび東京大学の大学院生が運営しています。,draft,
+a11y.skip,all,Skip to content,本文へ移動,draft,Shown only when someone tabs through the page with a keyboard
+home.hero.title,home,Interdisciplinary research in optics and biomedicine,光学と生命医学の学際研究,draft,One line under the event name
+home.hero.lead,home,"A student-led symposium bringing together graduate researchers from Boston and the University of Tokyo across optics, photonics and biomedicine.",ボストンと東京大学の大学院生が集い、光学・フォトニクス・生命医学の分野を横断して交流する、学生主体のシンポジウムです。,draft,
+home.hero.image,home,assets/photos/takeda-hall.jpg,assets/photos/takeda-hall.jpg,draft,Photo under the title. A path in the repo (assets/photos/...) or a direct https:// image link. Same in both columns.
+home.hero.image_alt,home,Opening session of the 2026 symposium in Takeda Hall,2026年シンポジウム開会セッション（武田ホール）,draft,Describes the photo for screen readers
+home.cta.schedule,home,View the program,プログラム,draft,
+home.cta.register,home,Register,参加登録,draft,
+home.highlights.title,home,Program highlights,プログラムの特色,draft,
+home.keynote.title,home,Keynote lectures,基調講演,draft,
+home.keynote.body,home,Leading researchers from around the world where their fields are heading.,太平洋を挟む両地域の第一線の研究者が、それぞれの分野の展望を語ります。,edited-en,
+home.career.title,home,Professional development,キャリア形成,draft,
+home.career.body,home,"Panels and small-group sessions on careers in academia, industry and beyond.",アカデミアや産業界など、多様なキャリアについてのパネルや少人数セッションを行います。,draft,
+home.talks.title,home,Student presentations,学生発表,draft,
+home.talks.body,home,"Graduate students present their research in short talks and posters, with time for questions and feedback.",大学院生が口頭発表やポスターで研究を紹介し、参加者と意見を交わします。,draft,
+home.keynote.image,home,assets/photos/keynote.jpg,assets/photos/keynote.jpg,draft,Optional photo above the item
+home.career.image,home,assets/photos/panel.jpg,assets/photos/panel.jpg,draft,Optional photo above the item
+home.talks.image,home,assets/photos/posters.jpg,assets/photos/posters.jpg,draft,Optional photo above the item
+home.gallery.title,home,The 2026 symposium,2026年の様子,draft,Heading above the photos from the gallery tab
+gallery.prev,home,Previous photo,前の写真,draft,Read aloud by screen readers
+gallery.next,home,Next photo,次の写真,draft,Read aloud by screen readers
+gallery.goto,home,Show photo,写真を表示,draft,"Read aloud for each dot, followed by its number"
+gallery.carousel,home,carousel,カルーセル,draft,Read aloud by screen readers
+gallery.slide,home,photo,写真,draft,Read aloud by screen readers
+home.speakers.title,home,Keynote speakers,基調講演,draft,
+home.speakers.tba,home,Speakers will be announced soon.,講演者は近日発表予定です。,draft,
+home.previous,home,[Visit the 2026 symposium site](https://wutgss2025.wordpress.com),[2026年のシンポジウムサイトはこちら](https://wutgss2025.wordpress.com),draft,Update the link to last year's site
+home.closing.title,home,See you in Boston.,ボストンでお会いしましょう。,draft,Heading of the last section on the home page
+schedule.title,schedule,Schedule,プログラム,draft,
+schedule.intro,schedule,The program is subject to change. All times are U.S. Eastern Time (ET).,プログラムは変更になる場合があります。時刻はすべて米国東部時間（ET）です。,draft,Shown above the timetable once the schedule tab has rows
+schedule.tba,schedule,"The program is being planned and will be posted here. The symposium runs October 20-23, 2027 in Boston at the MGH Simches Research Center, with sessions planned at nearby universities and companies.",プログラムは現在調整中で、決まり次第こちらに掲載します。シンポジウムは2027年10月20日〜23日に、ボストンのMGH Simches Research Centerで開催します。近隣の大学や企業でもセッションを計画しています。,draft,Shown while the schedule tab is empty
+schedule.col.time,schedule,Time,時間,draft,
+schedule.col.session,schedule,Session,内容,draft,
+schedule.col.place,schedule,Place,会場,draft,
+schedule.map.title,schedule,Getting there,会場へのアクセス,draft,
+schedule.map.place,schedule,MGH Simches Research Center,MGH Simches Research Center,draft,
+schedule.map.address,schedule,"185 Cambridge Street, Boston, MA 02114","185 Cambridge Street, Boston, MA 02114（米国）",draft,
+schedule.map.query,schedule,"MGH Simches Research Center, 185 Cambridge St, Boston, MA 02114","MGH Simches Research Center, 185 Cambridge St, Boston, MA 02114",draft,What the map searches for. Empty to hide the map.
+schedule.map.open,schedule,Open in Google Maps,Googleマップで開く,draft,
+team.title,team,Team,チーム,draft,
+team.body,team,"The Boston/U-Tokyo Graduate Symposium is planned and run each year by graduate students from Boston-area universities and the University of Tokyo.
+
+Now in its sixth year, it gives early-career researchers in optics, life sciences, and biomedical engineering a place to share their work, meet peers across the world and start collaborations.","ボストン・東京大学 大学院生シンポジウムは、ボストン地域の大学と東京大学の大学院生が毎年企画・運営しています。
+
+6年目を迎える今回も、光学、生命科学、医用工学の分野の若手研究者が研究成果を共有し、世界中の仲間と出会い、共同研究を始める場を提供します。",draft,
+team.image,team,assets/photos/group.jpg,assets/photos/group.jpg,draft,Optional photo beside the text
+team.organizers.title,team,Symposium chairs,シンポジウム委員長,draft,
+team.organizers.tba,team,The organizing committee will be listed here soon.,実行委員は近日掲載予定です。,draft,Shown while the people tab has no organizer rows
+team.bio.show,team,View bio,経歴を見る,draft,Button under a person who has a bio
+team.bio.hide,team,Hide bio,経歴を閉じる,draft,Same button once the bio is open
+sponsors.title,sponsors,Sponsors,協賛・協力,draft,
+sponsors.intro,sponsors,,,draft,Optional text above the lists. Empty to show none.
+sponsors.nonprofit.title,sponsors,Non-profit partners,協力団体,draft,
+sponsors.industry.title,sponsors,Past industry sponsors,これまでの協賛企業,draft,
+sponsors.cta.title,sponsors,Interested in sponsoring?,ご協賛をご検討の方へ,draft,
+sponsors.cta.body,sponsors,We welcome support from companies and organizations for the 2027 symposium. Contact the organizing committee to talk about how you can get involved.,2027年シンポジウムへのご協賛・ご協力を歓迎しています。詳しくは実行委員会までお問い合わせください。,draft,
+sponsors.cta.button,sponsors,Contact us,お問い合わせ,draft,
+contact.title,contact,Contact,お問い合わせ,draft,
+contact.body,contact,Questions about the symposium? Email the organizing committee and we will get back to you.,シンポジウムに関するご質問は、実行委員会までメールでお問い合わせください。,draft,
+contact.usa.label,contact,USA,米国,draft,
+contact.usa.email,contact,zuriel@mit.edu,zuriel@mit.edu,draft,Same address in both columns
+contact.japan.label,contact,Japan,日本,draft,
+contact.japan.email,contact,okawa-haruto1243@g.ecc.u-tokyo.ac.jp,okawa-haruto1243@g.ecc.u-tokyo.ac.jp,draft,Same address in both columns
+register.title,register,Register,参加登録,draft,
+register.body,register,"Registration is through an online form. The deadline, and any fee, will be listed here when registration opens.",参加登録はオンラインフォームで受け付けます。締切や参加費（必要な場合）は、受付開始時にこちらでお知らせします。,draft,
+register.button,register,Open the registration form,登録フォームを開く,draft,
+register.form_url,register,,,draft,Paste the Google Form link here (same in both columns). Leave empty until registration opens.
+register.closed,register,Registration will open soon.,参加登録は近日開始予定です。,draft,
