@@ -139,7 +139,7 @@ function layout({ lang, page, t, root, body, data }) {
   <div class="wrap header-inner">
     <div class="brand-wrap">
       ${emblems(data, lang, root)}
-      <a class="brand" href="${root}${lang}/" aria-label="${esc(t("site.name"))}">${mark(t("brand.line1"))}</a>
+      <a class="brand" href="${root}${lang}/" aria-label="${esc(t("site.name"))}">${mark(t("brand.header") || t("brand.line1"))}</a>
     </div>
     <nav class="nav" aria-label="Main">${nav}</nav>
     <div class="header-tools">

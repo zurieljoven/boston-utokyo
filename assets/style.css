@@ -102,7 +102,8 @@ h1, h2, h3 { margin: 0; line-height: 1.1; letter-spacing: -0.025em; font-weight:
 .panel .details dd:lang(ja) { font-size: 1rem; letter-spacing: 0; }
 
 /* Institution emblems at the left of the header */
-.brand-wrap { display: flex; align-items: center; gap: 14px; }
+.brand-wrap { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.brand-wrap .emblems { flex-shrink: 0; }
 .emblems { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 6px; }
 .emblems img { height: 30px; width: auto; }
 
@@ -249,7 +250,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .h1-main:lang(ja) { font-size: 2.2rem; }
   .h1-sub:lang(ja) { font-size: 1.5rem; }
   .emblems img { height: 26px; }
-  .brand-wrap { gap: 10px; }
+  .brand-wrap { gap: 8px; }
+  .brand { font-size: 0.92rem; }
+  .brand:lang(ja) { font-size: 0.86rem; }
   .section { padding: 72px 0; }
   .section-title { margin-bottom: 36px; }
   .tiles { grid-template-columns: 1fr; }

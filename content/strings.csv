@@ -1,8 +1,9 @@
 key,page,en,ja,status,notes
-site.name,all,Boston/U-Tokyo Graduate Symposium,ボストン・東京大学 大学院生シンポジウム,draft,
+site.name,all,Boston/U-Tokyo Graduate Symposium 2027,ボストン・東京大学 大学院生シンポジウム（2027年）,draft,
 brand.edition,all,6th Annual,第6回,draft,Shown before the name on the home title and in the footer. Update each year.
 brand.line1,all,Boston/U-Tokyo,ボストン・東京大学,draft,First line of the name in the header and home title. The / is shown in the accent color.
-brand.line2,all,Graduate Symposium,大学院生シンポジウム,draft,Second line of the name
+brand.line2,all,Graduate Symposium 2027,大学院生シンポジウム2027,draft,Second line of the name
+brand.header,all,Boston/U-Tokyo Symposium 2027,ボストン・東京大学 シンポジウム2027,draft,Name at the top left of every page. The first / or ・ is shown in the accent color.
 site.edition,all,"The 6th Annual Symposium, 2027",第6回シンポジウム（2027年）,draft,
 event.dates.label,all,Dates,日程,draft,
 event.venue.label,all,Location,開催地,draft,
@@ -26,7 +27,7 @@ home.cta.schedule,home,View the program,プログラム,draft,
 home.cta.register,home,Register,参加登録,draft,
 home.highlights.title,home,Program highlights,プログラムの特色,draft,
 home.keynote.title,home,Keynote lectures,基調講演,draft,
-home.keynote.body,home,Leading researchers from around the world where their fields are heading.,太平洋を挟む両地域の第一線の研究者が、それぞれの分野の展望を語ります。,edited-en,
+home.keynote.body,home,Leading researchers from around the world share where their fields are heading.,世界各地の第一線の研究者が、それぞれの分野の展望を語ります。,draft,
 home.career.title,home,Professional development,キャリア形成,draft,
 home.career.body,home,"Panels and small-group sessions on careers in academia, industry and beyond.",アカデミアや産業界など、多様なキャリアについてのパネルや少人数セッションを行います。,draft,
 home.talks.title,home,Student presentations,学生発表,draft,
